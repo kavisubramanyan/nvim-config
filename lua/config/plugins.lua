@@ -1,5 +1,5 @@
 vim.pack.add({
-	"https://github.com/Mofiqul/vscode.nvim",
+	"https://github.com/projekt0n/github-nvim-theme",
 	"https://github.com/ibhagwan/fzf-lua",
 	"https://github.com/nvim-treesitter/nvim-treesitter",
 	"https://github.com/mason-org/mason.nvim",
@@ -17,4 +17,4 @@ require("mason").setup()
 require("mini.pairs").setup()
 
 vim.opt.background = "dark"
-vim.cmd.colorscheme("vscode")
+vim.cmd.colorscheme("github_dark_default")

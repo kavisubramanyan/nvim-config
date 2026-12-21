@@ -12,6 +12,9 @@ map("n", "<leader>ff", "<cmd>FzfLua files<CR>", { desc = "Find files" })
 map("n", "<leader>fg", "<cmd>FzfLua live_grep<CR>", { desc = "Search text" })
 map("n", "<leader>fb", "<cmd>FzfLua buffers<CR>", { desc = "Find buffers" })
 map("n", "<leader>fh", "<cmd>FzfLua helptags<CR>", { desc = "Find help" })
+map("n", "<leader>fc", "<cmd>FzfLua colorschemes<CR>", {
+	desc = "Find colorscheme",
+})
 
 -- Git navigation
 map("n", "]c", "<cmd>Gitsigns nav_hunk next<CR>")
